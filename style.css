@@ -4,3 +4,5 @@
 .brand img{width:46px;height:46px;max-height:46px;object-fit:contain}.brand strong{font-size:21px}.brand strong::after{content:' CUPISSA';font-size:12px;color:#e9d5ff;letter-spacing:1px}
 
 #status{color:#e9d5ff}header{background:#38156e}.brand img{background:#17131e;width:46px;height:46px;max-height:46px;padding:0}.order{border:1px solid #583685}.done{background:#a855f7;color:#140c20}.done:hover{background:#c084fc}#login h1{color:#3b176e}
+
+.no-design{margin-top:8px;background:transparent;color:#e9d5ff;border:1px solid #a855f7}.no-design:hover{background:#38156e}
